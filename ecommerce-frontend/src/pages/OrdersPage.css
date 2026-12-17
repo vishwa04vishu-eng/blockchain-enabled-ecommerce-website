@@ -1,0 +1,42 @@
+.orders-page { min-height: 100vh; background: #f5f6fa; padding: 2rem; }
+.orders-container { max-width: 800px; margin: 0 auto; }
+.orders-container h1 { font-size: 1.8rem; font-weight: 800; color: #1a1a2e; margin-bottom: 1.5rem; }
+.orders-loading { text-align: center; padding: 5rem; font-size: 1.2rem; color: #888; }
+
+.orders-empty { background: #fff; border-radius: 16px; padding: 4rem; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.07); }
+.orders-empty .empty-icon { font-size: 4rem; margin-bottom: 1rem; }
+.orders-empty h3 { font-size: 1.3rem; color: #1a1a2e; margin-bottom: 0.5rem; }
+.orders-empty p { color: #888; margin-bottom: 1.5rem; }
+.btn-shop-now { display: inline-block; background: #e94560; color: #fff; padding: 0.75rem 1.75rem; border-radius: 8px; font-weight: 600; text-decoration: none; }
+
+.orders-list { display: flex; flex-direction: column; gap: 1rem; }
+
+.order-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: transform 0.15s, box-shadow 0.15s;
+  border: 1px solid transparent;
+}
+.order-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.1); border-color: #e94560; }
+
+.order-number { font-weight: 700; color: #1a1a2e; font-size: 0.95rem; margin-bottom: 0.3rem; }
+.order-date { color: #888; font-size: 0.85rem; }
+.order-items-count { color: #aaa; font-size: 0.8rem; margin-top: 0.2rem; }
+
+.order-card-right { display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; }
+.order-status { color: #fff; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.5px; }
+.order-amount { font-size: 1.1rem; font-weight: 700; color: #1a1a2e; }
+.order-view { font-size: 0.85rem; color: #e94560; font-weight: 600; }
+
+.orders-pagination { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: 2rem; }
+.orders-pagination button { padding: 0.5rem 1rem; border: 1px solid #ddd; background: #fff; border-radius: 7px; cursor: pointer; }
+.orders-pagination button:disabled { opacity: 0.4; cursor: not-allowed; }
+.orders-pagination span { color: #888; font-size: 0.9rem; }
+

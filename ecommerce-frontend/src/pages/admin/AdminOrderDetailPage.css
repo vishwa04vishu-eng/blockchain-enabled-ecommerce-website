@@ -1,0 +1,317 @@
+.admin-order-detail-page {
+  min-height: 100vh;
+  background: #f0f2f5;
+  padding: 2rem;
+}
+
+.admin-order-container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.order-main-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.order-hero-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.order-tag {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #e94560;
+  letter-spacing: 1px;
+}
+
+.order-hero-bar h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin: 0.2rem 0;
+}
+
+.order-meta-date {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.status-controller {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.status-controller label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #555;
+}
+
+.status-controller select {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1.5px solid #1a1a2e;
+  font-size: 0.95rem;
+  font-weight: 700;
+  background: #fff;
+  cursor: pointer;
+}
+
+.order-two-col {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2rem;
+}
+
+.col-left h3 {
+  font-size: 1.05rem;
+  color: #1a1a2e;
+  margin-bottom: 1rem;
+}
+
+.items-table {
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 1.2rem;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #f5f5f5;
+  font-size: 0.92rem;
+}
+
+.item-row:last-child {
+  border-bottom: none;
+}
+
+.unit-cost {
+  display: block;
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.2rem;
+}
+
+.item-sub {
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.order-cost-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cost-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.92rem;
+  color: #555;
+}
+
+.cost-line.total {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1a1a2e;
+  border-top: 1px solid #eee;
+  padding-top: 0.8rem;
+  margin-top: 0.4rem;
+}
+
+.customer-info-box,
+.shipping-info-box {
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.customer-info-box h4,
+.shipping-info-box h4 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #555;
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.4rem;
+}
+
+.customer-info-box p,
+.shipping-info-box p {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 0.35rem;
+}
+
+/* Blockchain Admin Card */
+.blockchain-admin-card {
+  background: #1a1a2e;
+  color: #fff;
+  border-radius: 14px;
+  padding: 1.8rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.bc-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 1.2rem;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.bc-card-header h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.bc-card-header p {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.bc-actions {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.btn-bc-verify {
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-bc-retry {
+  background: #e94560;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-bc-verify:disabled,
+.btn-bc-retry:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.bc-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+}
+
+.bc-data-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.bc-data-item.error-span {
+  grid-column: span 2;
+}
+
+.bc-data-item label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  color: #888;
+  letter-spacing: 0.5px;
+}
+
+.bc-data-item code {
+  background: rgba(255,255,255,0.06);
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 0.82rem;
+  word-break: break-all;
+  color: #4cd137;
+}
+
+.bc-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  width: fit-content;
+}
+
+.bc-badge.confirmed { background: #27ae60; color: #fff; }
+.bc-badge.pending   { background: #f39c12; color: #fff; }
+.bc-badge.failed    { background: #e74c3c; color: #fff; }
+
+.bc-err {
+  color: #ff6b6b;
+  font-size: 0.85rem;
+}
+
+.bc-empty-notice {
+  color: #bbb;
+  font-size: 0.95rem;
+  padding: 1rem 0;
+}
+
+.verification-pop-alert {
+  margin-top: 1.2rem;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.verification-pop-alert.valid {
+  background: rgba(39, 174, 96, 0.2);
+  border: 1px solid #27ae60;
+  color: #4cd137;
+}
+
+.verification-pop-alert.invalid {
+  background: rgba(231, 76, 60, 0.2);
+  border: 1px solid #e74c3c;
+  color: #ff6b6b;
+}
+
+.admin-detail-loading {
+  padding: 5rem;
+  text-align: center;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .order-two-col {
+    grid-template-columns: 1fr;
+  }
+  .bc-details-grid {
+    grid-template-columns: 1fr;
+  }
+  .bc-data-item.error-span {
+    grid-column: span 1;
+  }
+}
+

@@ -1,0 +1,95 @@
+.admin-orders-page {
+  min-height: 100vh;
+  background: #f0f2f5;
+  padding: 2rem;
+}
+
+.admin-orders-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.status-filter-pills {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.pill-btn {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0.45rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pill-btn.active {
+  background: #1a1a2e;
+  color: #fff;
+  border-color: #1a1a2e;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.orders-table th {
+  background: #fafafa;
+  padding: 1rem 1.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #888;
+  text-transform: uppercase;
+  border-bottom: 1px solid #eee;
+}
+
+.orders-table td {
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid #f5f5f5;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+.order-link {
+  font-weight: 700;
+  color: #1a1a2e;
+  text-decoration: none;
+}
+
+.order-link:hover {
+  color: #e94560;
+}
+
+.status-selector {
+  padding: 0.35rem 0.65rem;
+  border-radius: 8px;
+  border: 1.5px solid;
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: #fff;
+  cursor: pointer;
+}
+
+.view-detail-btn {
+  display: inline-block;
+  padding: 0.35rem 0.8rem;
+  background: #f0f2f5;
+  color: #1a1a2e;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.view-detail-btn:hover {
+  background: #1a1a2e;
+  color: #fff;
+}
+

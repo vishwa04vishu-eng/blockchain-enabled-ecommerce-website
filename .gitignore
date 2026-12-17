@@ -1,0 +1,14 @@
+/ecommerce-backup/
+
+**/node_modules/
+**/target/
+**/dist/
+**/artifacts/
+**/cache/
+**/.env*
+**/*.local
+**/application-local.properties
+
+.DS_Store
+.idea/
+.vscode/
